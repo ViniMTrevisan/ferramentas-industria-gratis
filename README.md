@@ -60,3 +60,9 @@ Licença MIT — use, copie e adapte livremente na sua fábrica.
 - [Planilha de Redução de Setup (SMED)](planilhas/planilha-smed-setup.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/reducao-de-setup-smed-na-industria)
 - [Planilha de Saving de Compras](planilhas/planilha-saving-compras.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/como-calcular-saving-de-compras-na-industria)
 - [Planilha de Custo de Manutenção de Estoque](planilhas/planilha-custo-estoque.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/custo-de-manutencao-de-estoque-na-industria)
+
+- [Planilha de Custo Hora-Máquina Industrial](planilhas/planilha-custo-hora-maquina.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/como-calcular-custo-hora-maquina-na-industria)
+- [Planilha de Disponibilidade de Máquinas](planilhas/planilha-disponibilidade-maquinas.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/disponibilidade-e-eficiencia-de-maquinas-na-industria)
+- [Planilha de Margem e Markup Industrial](planilhas/planilha-margem-markup-industrial.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/margem-e-markup-na-industria)
+- [Planilha de Produtividade por Turno](planilhas/planilha-produtividade-turno.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/como-calcular-produtividade-industrial-por-turno)
+- [Planilha de Lead Time de Produção e PCE](planilhas/planilha-lead-time-producao.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/lead-time-de-producao-na-industria)
