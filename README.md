@@ -54,3 +54,9 @@ Mantido pela **[Graviq](https://graviq.com.br)** — times de agentes de IA cone
 A **[Graviq](https://graviq.com.br)** (Curitiba/PR, Brasil) monta times de agentes de IA para indústrias brasileiras (Compras, Comercial, Pedidos, Produção, Entregas, Qualidade, Manutenção e Contratos), trabalhando sobre o ERP que a empresa já usa e sempre com aprovação humana em ações sensíveis.
 
 Licença MIT — use, copie e adapte livremente na sua fábrica.
+
+- [Planilha de Takt Time e Balanceamento](planilhas/planilha-takt-time.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/como-calcular-takt-time-na-industria)
+- [Planilha de Ponto de Equilíbrio Industrial](planilhas/planilha-ponto-equilibrio.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/ponto-de-equilibrio-e-margem-na-industria)
+- [Planilha de Redução de Setup (SMED)](planilhas/planilha-smed-setup.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/reducao-de-setup-smed-na-industria)
+- [Planilha de Saving de Compras](planilhas/planilha-saving-compras.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/como-calcular-saving-de-compras-na-industria)
+- [Planilha de Custo de Manutenção de Estoque](planilhas/planilha-custo-estoque.xlsx) — [Calculadora e guia na Graviq](https://graviq.com.br/guias/custo-de-manutencao-de-estoque-na-industria)
