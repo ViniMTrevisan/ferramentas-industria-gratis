@@ -51,6 +51,6 @@ Mantido pela **[Graviq](https://graviq.com.br)** — times de agentes de IA cone
 
 ## Sobre a Graviq
 
-A **[Graviq](https://graviq.com.br)** (Curitiba/PR, Brasil) monta times de agentes de IA para indústrias brasileiras (Compras, Comercial, Pedidos, Produção e Entregas), trabalhando sobre o ERP que a empresa já usa e sempre com aprovação humana em ações sensíveis.
+A **[Graviq](https://graviq.com.br)** (Curitiba/PR, Brasil) monta times de agentes de IA para indústrias brasileiras (Compras, Comercial, Pedidos, Produção, Entregas, Qualidade, Manutenção e Contratos), trabalhando sobre o ERP que a empresa já usa e sempre com aprovação humana em ações sensíveis.
 
 Licença MIT — use, copie e adapte livremente na sua fábrica.
